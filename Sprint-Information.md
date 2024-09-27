@@ -50,3 +50,47 @@
 * Frontend: Working dashboard with posts and initial profile view matching Figma.
 
 ***
+# Sprint 3: Week 5-6 (Oct 14 - Oct 27)
+**Focus**: DMing, profiles, and social groups based on Figma.
+
+**Backend**:
+
+* Implement messaging (DM) functionality.
+
+* Set up API for social groups if needed (create, join, manage).
+
+**Frontend**:
+
+* Build DMing UI based on Figma.
+
+* Develop the group pages using Figma’s designs.
+
+* Refine user profiles to fully match Figma.
+
+**Deliverables**:
+
+* Backend: Messaging API, group creation APIs.
+
+* Frontend: DMing and group page matching Figma designs.
+
+***
+# Week 7-8 (Sprint 4: Oct 28 - Nov 10)
+**Focus**: News page and live video, aligning with Figma.
+
+**Backend**:
+
+* Develop backend for news posts.
+
+* Implement live video functionality using third-party services or API.
+
+**Frontend**:
+
+* Build the news page based on Figma designs.
+
+* Integrate live video into dashboard and profile.
+
+**Deliverables**:
+
+* Backend: News and live video integration.
+
+* Frontend: Fully functional news page and live video player in the app.
