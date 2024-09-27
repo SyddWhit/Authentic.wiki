@@ -94,3 +94,19 @@
 * Backend: News and live video integration.
 
 * Frontend: Fully functional news page and live video player in the app.
+
+***
+# Week 9-10 (Sprint 5: Nov 11 - Nov 24)
+**Focus**: Bug fixing, performance optimization, and final design refining.
+
+**Backend**:
+
+* Fine-tune database and API performance.
+
+**Frontend**:
+
+* Fix bugs and improve performance.
+
+**Deliverables**:
+
+* Polished app to launch!!!!
